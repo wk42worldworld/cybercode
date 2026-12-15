@@ -1085,8 +1085,8 @@
       }
     ],
     "needsApiKey": true,
-    "websiteUrl": "https://www.atlascloud.ai",
-    "apiKeyUrl": "https://console.atlascloud.ai/api-keys"
+    "websiteUrl": "https://www.atlascloud.ai?utm_source=github&utm_medium=link&utm_campaign=cybercode",
+    "apiKeyUrl": "https://console.atlascloud.ai/api-keys?utm_source=github&utm_medium=link&utm_campaign=cybercode"
   },
   {
     "id": "piapi",
